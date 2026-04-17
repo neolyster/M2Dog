@@ -1,0 +1,22 @@
+data/
+checkpoints/
+checkpoints_progress/
+output_dir/
+OUTPUT_DIR/
+pics/
+logs/
+temp/
+
+# 不上传某类文件
+*.pth
+*.pt
+*.bag
+*.csv
+*.log
+
+# Python常见
+__pycache__/
+*.pyc
+
+# Linux常见
+.DS_Store
